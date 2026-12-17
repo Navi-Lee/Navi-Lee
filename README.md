@@ -6,4 +6,6 @@
 
 Contributed to [React.dev](https://github.com/reactjs/zh-hans.react.dev) · [PR #1903](https://github.com/reactjs/zh-hans.react.dev/pull/1903) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat) · [PR #1982](https://github.com/reactjs/zh-hans.react.dev/pull/1982) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat), etc...
 
+Contributed to [DeerFlow](https://github.com/bytedance/deer-flow) · [PR #9371](https://github.com/bytedance/deer-flow/pull/9371) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat)
+
 And building and maintaining my own open-source projects.
